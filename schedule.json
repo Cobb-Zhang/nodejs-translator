@@ -1,0 +1,32 @@
+{
+  "enabled": true,
+  "cron": "0 2 * * *",
+  "watchDirectory": "./input",
+  "outputDirectory": "./output",
+  "targetLanguages": [
+    "English",
+    "Japanese"
+  ],
+  "options": {
+    "processSubdirectories": true,
+    "backupOriginal": true,
+    "cleanupAfterDays": 7
+  },
+  "notification": {
+    "enabled": false,
+    "webhook": "",
+    "email": {
+      "enabled": false,
+      "to": [],
+      "smtp": {
+        "host": "",
+        "port": 587,
+        "secure": false,
+        "auth": {
+          "user": "",
+          "pass": ""
+        }
+      }
+    }
+  }
+}

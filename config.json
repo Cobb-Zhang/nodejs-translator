@@ -1,0 +1,33 @@
+{
+  "ai": {
+    "provider": "openai",
+    "apiKey": "",
+    "baseURL": "",
+    "model": "gpt-3.5-turbo",
+    "batchSize": 20,
+    "delayMs": 1000
+  },
+  "translate": {
+    "defaultLanguage": "English",
+    "supportedLanguages": [
+      "English",
+      "Japanese",
+      "Korean",
+      "French",
+      "German",
+      "Spanish",
+      "Portuguese",
+      "Russian"
+    ],
+    "options": {
+      "translateGlb": true,
+      "preserveFormatting": true,
+      "enableCache": true
+    }
+  },
+  "output": {
+    "defaultSuffix": "_translated",
+    "createBackup": true,
+    "preserveStructure": true
+  }
+}
